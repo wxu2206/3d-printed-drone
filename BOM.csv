@@ -2,11 +2,11 @@ Category,Component,Name,Qty,Unit Cost (CAD),Unit Cost (CNY),Total (CAD),Purchase
 Electronic Components,Brushless Motor,T-Motor F1408 II KV 2800 Pack of 4,1,68.53,320.4,68.53,https://e.tb.cn/h.jrqLRvclmWUvALq?tk=2hon68IFpwG,Approximate CAD price
 Electronic Components,Flight Controller,F405 Mini AM32 40A Oddity RC,1,26.77,125,26.77,https://e.tb.cn/h.jJfYHLQMRwiBdnb?tk=PLAb68IGuGS,Approximate CAD price
 Electronic Components,Smoke Stopper,SpeedyBee XT30/XT60 Smoke Stopper,1,15.38,,15.38,https://www.amazon.ca/dp/B0CTH94Y21,
-Electronic Components,FPV Camera,RunCam Phoenix 2 Joshua Edition 1000TVL,1,,,,https://www.amazon.ca/dp/B0C2TK5JGR,
-Electronic Components,Video Transmitter,AKK FX3 Ultimate 5.8GHz VTX,1,,,,https://www.amazon.ca/dp/B07DYL677Z,Includes MMCX antenna
-Electronic Components,Battery,Zeee Graphene LiPo Battery,1,,,,https://www.amazon.ca/dp/B0868RDZZP,
-Electronic Components,PM2.5 Sensor,LiebeWH PMS7003 Air Quality Sensor,1,,,,https://www.amazon.ca/dp/B08R7MSD4T,
-Mechanical Components,Frame,3D Printed ASA Frame,,,,,, Printed
+Electronic Components,FPV Camera,RunCam Phoenix 2 Joshua Edition 1000TVL,1,50.39,,50.39,https://www.amazon.ca/dp/B0C2TK5JGR,
+Electronic Components,Video Transmitter,AKK FX3 Ultimate 5.8GHz VTX,1,42.92,,42.92,https://www.amazon.ca/dp/B07DYL677Z,25/200/400/600mW switchable
+Electronic Components,Battery,Zeee 4S 14.8V 1500mAh 120C Graphene LiPo XT60 (2 Pack),1,47.59,,47.59,https://www.amazon.ca/dp/B0868RDZZP,2 Batteries
+Electronic Components,PM2.5 Sensor,LiebeWH PMS7003 Air Quality Sensor,1,40.21,,40.21,https://www.amazon.ca/dp/B08R7MSD4T,
+Mechanical Components,Frame,3D Printed ASA Frame,,,,,,Printed
 Mechanical Components,Propellers,Gemfan 4024-2 HQ4025 Pack of 4,1,2.91,13.6,2.91,https://e.tb.cn/h.jJf0xjAjVdO6Jcm?tk=45y668ItMHO,Approximate CAD price
 Mechanical Components,ASA Filament,Polymaker ASA,1,28.99,,28.99,https://www.amazon.ca/dp/B09DKPYYBP,
 Existing Equipment,FlySky FS-i6X Controller,,,,,,,Already own
@@ -16,4 +16,6 @@ Existing Equipment,Microcontroller,ESP32-WROOM-32,,,,,,Already own
 Existing Equipment,Soldering Iron,,,,,,,Already own
 Existing Equipment,Battery Charger,,,,,,,Already own
 Existing Equipment,Screwdrivers & Screws,,,,,,,Already own
+Existing Equipment,Multimeter,Digital Multimeter,,,,,,Already own
 Shipping,Shipping Cost,,1,19.70,93,19.70,,Approximate CAD price
+Total,,,,,,343.39,,
